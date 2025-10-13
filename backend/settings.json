@@ -1,0 +1,5 @@
+{
+  "max_features": 500,
+  "n_estimators": 50,
+  "learning_rate": 0.1
+}

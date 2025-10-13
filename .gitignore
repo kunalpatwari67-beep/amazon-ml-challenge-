@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# Flask/Backend artifacts
+backend/__pycache__/
+backend/*.log
+
+# Node/React
+smartprice-frontend/node_modules/
+smartprice-frontend/.env
+smartprice-frontend/.next/
+smartprice-frontend/build/
+smartprice-frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Model bundles (keep tracked ones explicitly)
+backend/*.pkl
+!backend/model_bundle_cloudpickle.pkl
